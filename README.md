@@ -63,13 +63,13 @@ A modern, real-time digital notice board application built with **TanStack Start
    bun dev
    ```
 
-### 📦 Building for Production
+### 📦 Building for Production:
 
 ```bash
 bun run build
 ```
 
-## 📂 Project Structure
+## 📂 Project Structure:
 
 - `src/routes/`: TanStack Router file-based routing.
 - `src/components/`: Reusable UI components.
@@ -77,7 +77,7 @@ bun run build
 - `src/integrations/`: Third-party service clients (Supabase).
 - `supabase/migrations/`: SQL migration files for database schema.
 
-## 📄 License
+## 📄 License:
 
 Distributed under the MIT License. See `LICENSE` for more information.
 
